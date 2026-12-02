@@ -1,0 +1,4 @@
+*.exe
+*.zip
+.env*
+publish-local.json

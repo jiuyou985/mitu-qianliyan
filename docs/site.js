@@ -1,0 +1,23 @@
+(() => {
+  const repository='jiuyou985/mitu-qianliyan';
+  const releases=`https://github.com/${repository}/releases`;
+  fetch(`https://api.github.com/repos/${repository}/releases/latest`,{headers:{Accept:'application/vnd.github+json'}})
+    .then(response=>{if(!response.ok)throw Error('暂时无法读取最新版本');return response.json();})
+    .then(release=>{
+      const installer=release.assets?.find(asset=>/^MituQianliyan-Setup.*\.exe$/i.test(asset.name));
+      const allowed=url=>{try{const u=new URL(url);return u.protocol==='https:'&&u.hostname==='github.com'&&u.pathname.startsWith('/'+repository+'/releases/');}catch{return false;}};
+      if(installer&&allowed(installer.browser_download_url))document.querySelectorAll('.download').forEach(link=>link.href=installer.browser_download_url);
+      document.querySelector('#release-version').textContent=release.tag_name.replace(/^v/i,'V');
+      const date=new Date(release.published_at);if(Number.isFinite(date.getTime()))document.querySelector('#release-date').textContent=date.toLocaleDateString('zh-CN',{timeZone:'Asia/Shanghai'});
+      if(allowed(release.html_url))document.querySelector('#latest-notes').href=release.html_url;
+      if(installer)document.querySelector('.download-meta').textContent=`${release.tag_name.replace(/^v/i,'V')} · Windows 64 位 · 完整安装包约 ${Math.round(installer.size/1048576)} MiB`;
+      if(release.tag_name!=='v3.0.4'){
+        document.querySelector('.update-card h3').textContent=release.name||'新版本已发布';
+        document.querySelector('.update-card ul').replaceChildren();
+        document.querySelector('#release-status').textContent='已有更新版本，点击完整说明查看本次更新内容。';
+      }
+    }).catch(()=>{
+      document.querySelector('#release-status').textContent='最新版本信息暂未载入。下载按钮仍可前往版本发布页。';
+      document.querySelectorAll('.download').forEach(link=>link.href=releases+'/latest');
+    });
+})();

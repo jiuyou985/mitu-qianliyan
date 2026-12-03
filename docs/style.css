@@ -43,3 +43,14 @@ body{line-height:1.7}
 @media(prefers-reduced-motion:reduce){.feature-grid article:nth-child(2)::after{animation:none}.update-card a{transition:none}}
 
 .site-brand-icon{display:block;object-fit:contain;border-radius:6px}
+.history-page{padding-top:60px;padding-bottom:72px;max-width:1000px}
+.history-page h1{font-size:44px;line-height:1.3;letter-spacing:-1px;margin:12px 0 18px}
+.history-lead{font-size:16px;color:var(--ink)}.history-note{font-size:12px;max-width:62em}
+.history-index{justify-content:flex-start;gap:12px;margin:28px 0 32px}.history-index a{padding:6px 12px;border:1px solid var(--line);border-radius:4px}
+.history-entry{border-top:1px solid var(--line);scroll-margin-top:24px}.history-entry:last-child{border-bottom:1px solid var(--line)}
+.history-entry summary{cursor:pointer;display:grid;grid-template-columns:90px 1fr 100px;gap:18px;align-items:center;padding:22px 0;list-style:none}.history-entry summary::-webkit-details-marker{display:none}
+.history-entry summary strong{color:var(--green);font-size:15px}.history-entry summary span{font-size:16px}.history-entry time{font:12px/1.7 ui-monospace,Consolas,monospace;color:var(--muted);text-align:right}
+.history-entry summary:hover span{text-decoration:underline;text-underline-offset:4px}.history-entry summary:focus-visible{outline:2px solid var(--green);outline-offset:4px}.history-entry[open] summary span{color:var(--green)}
+.history-entry summary span::after{content:'+';float:right;margin-left:12px;color:var(--muted)}.history-entry[open] summary span::after{content:'−'}
+.history-entry ul{margin:0 0 24px 108px;padding-left:18px;color:var(--muted);font-size:14px;line-height:1.75}.history-entry li{margin:8px 0}
+@media(max-width:680px){.history-page{padding-top:36px;padding-bottom:48px}.history-page h1{font-size:34px}.history-entry summary{grid-template-columns:72px 1fr;gap:6px 12px;padding:18px 0}.history-entry summary span{font-size:15px}.history-entry time{grid-column:2;text-align:left}.history-entry ul{margin-left:0;font-size:13px}.history-index{gap:8px}}

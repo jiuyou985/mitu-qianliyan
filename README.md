@@ -1,6 +1,6 @@
 # 迷途千里眼
 
-监控界的千里眼：看得远，盯得死，不眨眼。
+新游戏监控、APP 监控与退款原因分析。
 
 Windows 桌面客户端，提供 APP 变化监控、电商工具和新游戏监控。
 
@@ -22,4 +22,6 @@ Windows 桌面客户端，提供 APP 变化监控、电商工具和新游戏监�
 
 ## 版本更新
 
-每个版本的更新说明和安装包统一发布到 Releases。本仓库用于客户端下载与版本说明。
+[完整更新日志](CHANGELOG.md) · [在线查看](https://jiuyou985.github.io/mitu-qianliyan/changelog.html)
+
+历史文字记录按版本整理，公开安装包见 Releases。

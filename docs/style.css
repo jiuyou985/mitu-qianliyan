@@ -41,3 +41,5 @@ body{line-height:1.7}
 .editor-bar i:nth-child(3){background:#8bb895}
 .start .download{box-shadow:0 4px 12px rgba(0,100,80,.16)}
 @media(prefers-reduced-motion:reduce){.feature-grid article:nth-child(2)::after{animation:none}.update-card a{transition:none}}
+
+.site-brand-icon{display:block;object-fit:contain;border-radius:6px}

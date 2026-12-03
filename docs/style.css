@@ -28,8 +28,8 @@ body{line-height:1.7}
 .radar-preview{color:#343d37;line-height:1.65}
 .preview-heading span,.preview-row>span{color:#505c54}
 .feature-grid article:nth-child(2)::after,.feature-grid article:nth-child(3)::after{display:block;width:fit-content;margin-top:18px;color:#526057;font-size:11px;line-height:1.6}
-.feature-grid article:nth-child(2)::after{content:"运行状态 · 界面示意";padding-left:13px;background:radial-gradient(circle at 3px 50%,#438364 0 2px,transparent 2.5px);animation:status-breathe 3s ease-in-out infinite}
-.feature-grid article:nth-child(3)::after{content:"订单 → 对话 → 原因汇总";padding:4px 8px;border:1px solid rgba(0,0,0,.08);border-radius:3px;background:#f7f8f6}
+.feature-grid article:nth-child(2)::after{content:"运行状态（示意）";padding-left:13px;background:radial-gradient(circle at 3px 50%,#438364 0 2px,transparent 2.5px);animation:status-breathe 3s ease-in-out infinite}
+.feature-grid article:nth-child(3)::after{content:"订单 → 对话 → 退款原因";padding:4px 8px;border:1px solid rgba(0,0,0,.08);border-radius:3px;background:#f7f8f6}
 @keyframes status-breathe{0%,100%{opacity:1}50%{opacity:.65}}
 .update-card ul{font-size:11.5px;line-height:1.6}
 .update-card li{margin:13px 0}

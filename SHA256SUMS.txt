@@ -1,1 +1,1 @@
-24fb3169679c17a5e4db87e88e1b79b05e2982aef2b5091af4fc5cccb8b9333a  MituQianliyan-Setup-3.1.2.exe
+ca8cbda73b78ff962488ec9187a7a32b9aef4fb13b076b137c6b4181402065ff  MituQianliyan-Setup-3.1.3.exe

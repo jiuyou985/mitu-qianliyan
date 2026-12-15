@@ -1,1 +1,1 @@
-8c2cf84a703cc3e0c0a0fcfe098e855a223620f45e1bec763ff8f1181575caf0  MituQianliyan-Setup-3.1.8.exe
+32da503a27c6098b740e6201ad17c0f0b253f9acf2fae6a7da18c66bf0a0b82e  MituQianliyan-Setup-3.2.1.exe

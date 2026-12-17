@@ -1,0 +1,9 @@
+{
+  "name": "异人之下｜角色与技能速查器",
+  "short_name": "技能速查器",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080b16",
+  "theme_color": "#0b1020",
+  "lang": "zh-CN"
+}

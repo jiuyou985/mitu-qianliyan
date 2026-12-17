@@ -1,0 +1,9 @@
+{
+  "name":"异人之下资料速查",
+  "short_name":"资料速查",
+  "start_url":"./index.html",
+  "display":"standalone",
+  "background_color":"#faf3e4",
+  "theme_color":"#faf3e4",
+  "lang":"zh-CN"
+}

@@ -12,7 +12,7 @@
 <div class="field"><label for="mode">当前模式</label><select class="select" id="mode"><option>通用参考</option><option>冒险（含养成数值）</option><option>切磋（公平竞技）</option></select></div>
 <div class="field full"><label>想优先解决的问题</label><div class="chips" id="problems"><button class="chip active" type="button" data-v="追击">追击</button><button class="chip" type="button" data-v="走位">走位</button><button class="chip" type="button" data-v="防御反击">防御反击</button><button class="chip" type="button" data-v="体力回复">体力回复</button><button class="chip" type="button" data-v="干扰身外身">干扰身外身</button><button class="chip" type="button" data-v="脱出">脱出</button></div></div>
 <div class="field full"><label for="budget">装配预算（点数）</label><div class="budget"><select class="select" id="budget"><option value="0">不限制预算</option><option value="2">最多 2 点</option><option value="3">最多 3 点</option><option value="4">最多 4 点</option></select><select class="select" id="verified"><option value="all">显示全部数据</option><option value="framework">只看机制框架已整理</option></select></div></div></div>
-<div class="actions"><button class="btn primary" id="go" type="button">确认筛选</button><button class="btn" id="reset" type="button">重置</button></div></section>
+<div class="filter-hint">条件改变后会自动更新结果，也可以点击“确认筛选”定位到结果。</div><div class="actions"><button class="btn primary" id="go" type="button">确认筛选</button><button class="btn" id="reset" type="button">重置</button></div></section>
 <div class="result-head"><span>建议结果</span><small id="resultNote" aria-live="polite"></small></div><section id="results" aria-live="polite"></section>
 <div class="section-title">两项身外身对照</div><section class="panel"><div class="compare"><select class="select" id="a" aria-label="第一项身外身"></select><select class="select" id="b" aria-label="第二项身外身"></select><button class="btn compare-btn" id="compareBtn" type="button">并排查看差异</button></div><div class="compare-box hidden" id="compareBox"></div></section>
 <p class="foot">版本：开服首版 · 最近更新：2026-12-17。建议依据游戏内说明和公开资料整理，具体数值、冷却与触发距离以正式服实际表现为准。</p></main><div class="toast" id="toast" role="status"></div>
@@ -35,6 +35,7 @@ function fill(){const html=data.map(x=>`<option value="${x.id}">${x.name} · ${x
 function compare(){const a=data.find(x=>x.id===$('#a').value),b=data.find(x=>x.id===$('#b').value);if(a.id===b.id){toast('请选择两个不同项目');return}$('#compareBox').classList.remove('hidden');$('#compareBox').innerHTML=`<div class="compare-grid"><div class="compare-cell"><b>${a.name}</b>装配点数：${a.cost}<br>适用问题：${a.use.join('、')}<br>适用模式：${a.modes.join('、')}<br>状态：${a.statusText}<br>定位说明：${a.position}<br>触发条件：${a.trigger}</div><div class="compare-cell"><b>${b.name}</b>装配点数：${b.cost}<br>适用问题：${b.use.join('、')}<br>适用模式：${b.modes.join('、')}<br>状态：${b.statusText}<br>定位说明：${b.position}<br>触发条件：${b.trigger}</div></div>`}
 $('#go').onclick=()=>{render();toast('筛选已确认，结果已更新')};$('#reset').onclick=()=>{problem='追击';$('#mode').value='通用参考';$('#budget').value='0';$('#verified').value='all';document.querySelectorAll('#problems .chip').forEach((x,i)=>x.classList.toggle('active',i===0));render();toast('筛选已重置')};$('#compareBtn').onclick=compare;['mode','budget','verified'].forEach(id=>$('#'+id).onchange=render);fill();render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});
 </script></body></html>
+
 
 
 

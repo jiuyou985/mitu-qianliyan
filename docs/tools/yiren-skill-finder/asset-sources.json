@@ -1,0 +1,177 @@
+{
+  "provider": "异人之下官方网站与腾讯游戏素材 CDN",
+  "assets": [
+    {
+      "file": "skill-9008-2.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9008/skill-2-icon.png",
+      "kind": "skill",
+      "label": "冯宝宝·猛龙过江技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9008.json",
+      "skillIndex": 2,
+      "entries": [
+        207
+      ],
+      "bytes": 2898
+    },
+    {
+      "file": "skill-9008-3.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9008/skill-3-icon.png",
+      "kind": "skill",
+      "label": "冯宝宝·无敌风火轮技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9008.json",
+      "skillIndex": 3,
+      "entries": [
+        208
+      ],
+      "bytes": 3404
+    },
+    {
+      "file": "skill-9008-1.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9008/skill-1-icon.png",
+      "kind": "skill",
+      "label": "冯宝宝·全活不打折技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9008.json",
+      "skillIndex": 1,
+      "entries": [
+        209
+      ],
+      "bytes": 8291
+    },
+    {
+      "file": "skill-9007-1.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9007/skill-1-icon.png",
+      "kind": "skill",
+      "label": "王也·单鞭技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9007.json",
+      "skillIndex": 1,
+      "entries": [
+        215
+      ],
+      "bytes": 8291
+    },
+    {
+      "file": "skill-9003-3.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9003/skill-3-icon.png",
+      "kind": "skill",
+      "label": "诸葛青·巽字·风绳技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9003.json",
+      "skillIndex": 3,
+      "entries": [
+        217,
+        218
+      ],
+      "bytes": 3720
+    },
+    {
+      "file": "skill-9009-1.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9009/skill-1-icon.png",
+      "kind": "skill",
+      "label": "张灵玉·万钧手技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9009.json",
+      "skillIndex": 1,
+      "entries": [
+        219
+      ],
+      "bytes": 8291
+    },
+    {
+      "file": "skill-9014-2.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9014/skill-2-icon.png",
+      "kind": "skill",
+      "label": "陆玲珑·灵蛇吐信/云步游踪技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9014.json",
+      "skillIndex": 2,
+      "entries": [
+        221
+      ],
+      "bytes": 3546
+    },
+    {
+      "file": "skill-9016-4.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9016/skill-4-icon.png",
+      "kind": "skill",
+      "label": "苑陶·炼器/囚牛技能图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9016.json",
+      "skillIndex": 4,
+      "entries": [
+        222
+      ],
+      "bytes": 3073
+    },
+    {
+      "file": "portrait-9012.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9012/web-avatar.png",
+      "kind": "portrait",
+      "label": "夏禾角色头像",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9012.json",
+      "entries": [
+        210,
+        211,
+        212
+      ],
+      "note": "角色头像；不将当前版本其他招式图标用于名称或形态不一致的社区条目。",
+      "bytes": 89861
+    },
+    {
+      "file": "portrait-9100.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9100/web-avatar.png",
+      "kind": "portrait",
+      "label": "张楚岚角色头像",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9100.json",
+      "entries": [
+        213,
+        214
+      ],
+      "note": "角色头像；不将当前版本其他招式图标用于名称或形态不一致的社区条目。",
+      "bytes": 90397
+    },
+    {
+      "file": "portrait-9007.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9007/web-avatar.png",
+      "kind": "portrait",
+      "label": "王也角色头像",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9007.json",
+      "entries": [
+        216
+      ],
+      "note": "角色头像；不将当前版本其他招式图标用于名称或形态不一致的社区条目。",
+      "bytes": 99539
+    },
+    {
+      "file": "portrait-9009.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/character/9009/web-avatar.png",
+      "kind": "portrait",
+      "label": "张灵玉角色头像",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/character-data/9009.json",
+      "entries": [
+        220
+      ],
+      "note": "角色头像；不将当前版本其他招式图标用于名称或形态不一致的社区条目。",
+      "bytes": 99216
+    },
+    {
+      "file": "body-133026.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133026/icon-round.png",
+      "kind": "body",
+      "label": "不摇碧莲身外身图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/body-data/133026.json",
+      "entries": [
+        5,
+        205
+      ],
+      "bytes": 16823
+    },
+    {
+      "file": "body-133041.png",
+      "url": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133041/icon-round.png",
+      "kind": "body",
+      "label": "九地之力身外身图标",
+      "source": "https://yirenzhixia.qq.com/act/a20240903ucdata/body-data/133041.json",
+      "entries": [
+        6,
+        206
+      ],
+      "bytes": 9289
+    }
+  ]
+}

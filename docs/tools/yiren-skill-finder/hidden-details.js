@@ -2,7 +2,7 @@
 const hiddenDetails = [
   {
     "id": 201,
-    "role": "通用 / 形态未提供",
+    "role": "通用",
     "skill": "普攻末段",
     "category": "通用操作",
     "node": "普攻末段命中瞬间点按防御，随即放开",
@@ -27,7 +27,7 @@ const hiddenDetails = [
   },
   {
     "id": 202,
-    "role": "通用 / 形态未提供",
+    "role": "通用",
     "skill": "普攻 / 技能动作",
     "category": "通用操作",
     "node": "普攻或技能动作中需要位移取消时",
@@ -52,7 +52,7 @@ const hiddenDetails = [
   },
   {
     "id": 203,
-    "role": "通用 / 形态未提供",
+    "role": "通用",
     "skill": "强制取消",
     "category": "通用操作",
     "node": "攻击动作中；普攻被防住、被投技/绝技命中时不可触发",
@@ -77,7 +77,7 @@ const hiddenDetails = [
   },
   {
     "id": 204,
-    "role": "通用 / 形态未提供",
+    "role": "通用",
     "skill": "垫步",
     "category": "通用操作",
     "node": "成功触发极限闪避",
@@ -155,7 +155,7 @@ const hiddenDetails = [
   },
   {
     "id": 207,
-    "role": "冯宝宝 / 形态未提供",
+    "role": "冯宝宝",
     "skill": "一技能·猛龙过江 完美刀气",
     "category": "实战机制",
     "node": "穿梭突刺结束、进入上撩收尾动作时再按技能；上撩即将劈出的瞬间为完美时机",
@@ -180,7 +180,7 @@ const hiddenDetails = [
   },
   {
     "id": 208,
-    "role": "冯宝宝 / 形态未提供",
+    "role": "冯宝宝",
     "skill": "二技能·无敌风火轮 脱手刀",
     "category": "实战机制",
     "node": "二技能两段踏步斩打完后的收尾后摇阶段再按技能",
@@ -206,7 +206,7 @@ const hiddenDetails = [
   },
   {
     "id": 209,
-    "role": "冯宝宝 / 形态未提供",
+    "role": "冯宝宝",
     "skill": "冯宝宝普攻 / 投技节奏",
     "category": "实战机制",
     "node": "前四段平推后可停；第五段击倒。对手防御时贴近普攻",
@@ -231,7 +231,7 @@ const hiddenDetails = [
   },
   {
     "id": 210,
-    "role": "夏禾 / 形态未提供",
+    "role": "夏禾",
     "skill": "迷情之旋 终结键时机",
     "category": "实战机制",
     "node": "突进即将贴到对手脸上的瞬间再按一次技能",
@@ -256,7 +256,7 @@ const hiddenDetails = [
   },
   {
     "id": 211,
-    "role": "夏禾 / 形态未提供",
+    "role": "夏禾",
     "skill": "欲望值叠层",
     "category": "实战机制",
     "node": "普攻五段命中；欢愉沉沦三段前踢接地面重踩命中",
@@ -281,7 +281,7 @@ const hiddenDetails = [
   },
   {
     "id": 212,
-    "role": "夏禾 / 形态未提供",
+    "role": "夏禾",
     "skill": "绝技·欲望天堂击杀返能",
     "category": "实战机制",
     "node": "用绝技完成击杀",
@@ -306,7 +306,7 @@ const hiddenDetails = [
   },
   {
     "id": 213,
-    "role": "张楚岚 / 形态未提供",
+    "role": "张楚岚",
     "skill": "金光双入口",
     "category": "实战机制",
     "node": "释放大招后；或成功做出完美闪避时",
@@ -331,7 +331,7 @@ const hiddenDetails = [
   },
   {
     "id": 214,
-    "role": "张楚岚 / 形态未提供",
+    "role": "张楚岚",
     "skill": "金光普攻第三段嘲讽动作",
     "category": "纯演出彩蛋",
     "node": "金光普攻第三段收住不打第四段",
@@ -356,7 +356,7 @@ const hiddenDetails = [
   },
   {
     "id": 215,
-    "role": "王也 / 形态未提供",
+    "role": "王也",
     "skill": "3A防御取消",
     "category": "实战机制",
     "node": "普攻第三段打完就停，不打第四段",
@@ -381,7 +381,7 @@ const hiddenDetails = [
   },
   {
     "id": 216,
-    "role": "王也 / 形态未提供",
+    "role": "王也",
     "skill": "八门搬运取消",
     "category": "实战机制",
     "node": "普攻第四段后摇 / 连招衔接时",
@@ -406,7 +406,7 @@ const hiddenDetails = [
   },
   {
     "id": 217,
-    "role": "诸葛青 / 形态未提供",
+    "role": "诸葛青",
     "skill": "风绳黄条反击",
     "category": "实战机制",
     "node": "按住格挡一段时间，中间出现黄色格挡条后再点普攻",
@@ -431,7 +431,7 @@ const hiddenDetails = [
   },
   {
     "id": 218,
-    "role": "诸葛青 / 形态未提供",
+    "role": "诸葛青",
     "skill": "风绳对浮空目标",
     "category": "实战机制",
     "node": "目标处于浮空状态时用风绳",
@@ -456,7 +456,7 @@ const hiddenDetails = [
   },
   {
     "id": 219,
-    "role": "张灵玉 / 形态未提供",
+    "role": "张灵玉",
     "skill": "普攻实为5A（第5段两连击）",
     "category": "实战机制",
     "node": "普攻打满后接防御可再4A",
@@ -481,7 +481,7 @@ const hiddenDetails = [
   },
   {
     "id": 220,
-    "role": "张灵玉 / 形态未提供",
+    "role": "张灵玉",
     "skill": "Q射线取消垫步接A",
     "category": "实战机制",
     "node": "Q起手到射线最后一段，不打最后爆炸",
@@ -506,7 +506,7 @@ const hiddenDetails = [
   },
   {
     "id": 221,
-    "role": "陆玲珑 / 形态未提供",
+    "role": "陆玲珑",
     "skill": "长按一技能9秒buff",
     "category": "实战机制",
     "node": "长按一技能",
@@ -531,7 +531,7 @@ const hiddenDetails = [
   },
   {
     "id": 222,
-    "role": "苑陶 / 形态未提供",
+    "role": "苑陶",
     "skill": "炼器机制",
     "category": "实战机制",
     "node": "炼器冷却好且需要强化槽位技能时",

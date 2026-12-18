@@ -1,7 +1,7 @@
 {
   "name": "异人之下｜基础战斗机制速查",
   "short_name": "战斗速查",
-  "start_url": "./index.html",
+  "start_url": "./?v=1.1.1",
   "display": "standalone",
   "background_color": "#faf3e4",
   "theme_color": "#faf3e4",

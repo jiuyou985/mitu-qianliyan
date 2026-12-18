@@ -1,0 +1,104 @@
+[
+  {
+    "id": "133043",
+    "name": "氓魂",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133043/icon-round.png",
+    "bytes": 16409
+  },
+  {
+    "id": "133041",
+    "name": "九地之力",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133041/icon-round.png",
+    "bytes": 9289
+  },
+  {
+    "id": "133038",
+    "name": "锤砰砰",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133038/icon-round.png",
+    "bytes": 9702
+  },
+  {
+    "id": "133031",
+    "name": "怒夫三拳",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133031/icon-round.png",
+    "bytes": 16110
+  },
+  {
+    "id": "133026",
+    "name": "不摇碧莲",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133026/icon-round.png",
+    "bytes": 16823
+  },
+  {
+    "id": "133024",
+    "name": "水银泻地",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133024/icon-round.png",
+    "bytes": 9549
+  },
+  {
+    "id": "133021",
+    "name": "神机如花阵",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133021/icon-round.png",
+    "bytes": 9410
+  },
+  {
+    "id": "133017",
+    "name": "迅雷之形",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133017/icon-round.png",
+    "bytes": 9555
+  },
+  {
+    "id": "133016",
+    "name": "小白长虫·雷旋",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133016/icon-round.png",
+    "bytes": 9594
+  },
+  {
+    "id": "133015",
+    "name": "乱金柝",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133015/icon-round.png",
+    "bytes": 9795
+  },
+  {
+    "id": "133011",
+    "name": "离字·遁地麒麟",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133011/icon-round.png",
+    "bytes": 8392
+  },
+  {
+    "id": "133010",
+    "name": "小白长虫·雷降",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133010/icon-round.png",
+    "bytes": 8872
+  },
+  {
+    "id": "133007",
+    "name": "八门搬运·瞬形",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133007/icon-round.png",
+    "bytes": 9545
+  },
+  {
+    "id": "133005",
+    "name": "巽字·风绳",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133005/icon-round.png",
+    "bytes": 10831
+  },
+  {
+    "id": "133004",
+    "name": "天女散花",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133004/icon-round.png",
+    "bytes": 9239
+  },
+  {
+    "id": "133003",
+    "name": "卷地风来",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133003/icon-round.png",
+    "bytes": 9476
+  },
+  {
+    "id": "133002",
+    "name": "三坛神将",
+    "icon": "https://game.gtimg.cn/images/yrzx2/a20250611img/body/133002/icon-round.png",
+    "bytes": 9239
+  }
+]

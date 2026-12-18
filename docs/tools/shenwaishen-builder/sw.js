@@ -1,5 +1,5 @@
-const CACHE='shenwaishen-builder-mobile-v5';
-const ASSETS=['./','./index.html','./manifest.webmanifest','./assets/hero-reference.png','./assets/xunlei.png','./assets/chiwen.png','./assets/jiudi.png','./assets/buyiao.png'];
+const CACHE='shenwaishen-builder-catalog-v6';
+const ASSETS=["./", "./index.html", "./catalog.js", "./app.js", "./manifest.webmanifest", "./assets/hero-reference.png", "./assets/133043.png", "./assets/133041.png", "./assets/133038.png", "./assets/133031.png", "./assets/133026.png", "./assets/133024.png", "./assets/133021.png", "./assets/133017.png", "./assets/133016.png", "./assets/133015.png", "./assets/133011.png", "./assets/133010.png", "./assets/133007.png", "./assets/133005.png", "./assets/133004.png", "./assets/133003.png", "./assets/133002.png"];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
   const keys=await caches.keys();

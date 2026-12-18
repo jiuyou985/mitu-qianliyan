@@ -1,10 +1,10 @@
 # 版本发布约定
 
-当前网页版本：1.1.1。此号码是工具版本，不代表游戏版本或实机验证记录。
+当前网页版本：1.1.2。此号码是工具版本，不代表游戏版本或实机验证记录。
 
 今后每次公开更新都提供带新版本参数的入口，例如：
 
-`https://jiuyou985.github.io/mitu-qianliyan/tools/yiren-skill-finder/?v=1.1.1`
+`https://jiuyou985.github.io/mitu-qianliyan/tools/yiren-skill-finder/?v=1.1.2`
 
 发布步骤：
 

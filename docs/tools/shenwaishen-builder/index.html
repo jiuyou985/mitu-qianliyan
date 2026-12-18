@@ -21,7 +21,7 @@
 <button class="chip" type="button" data-v="防御成功后反击接不上" aria-pressed="false">防住了却接不上反击</button>
 <button class="chip" type="button" data-v="想提前干扰身外身" aria-pressed="false">被身外身压着打</button>
 </div>
-<details class="more-filters"><summary>更多条件 <span id="moreSelection"></span></summary><div class="more-fields">
+<details class="more-filters" open><summary>更多条件 <span id="moreSelection"></span></summary><div class="more-fields">
 <div class="field"><span class="label">走位和体力细节</span><div class="chips">
 <button class="chip" type="button" data-v="走位调整" aria-pressed="false">走位调整</button><button class="chip" type="button" data-v="想省垫步体力" aria-pressed="false">想省垫步体力</button><button class="chip" type="button" data-v="被减速后走位困难" aria-pressed="false">被减速后走位困难</button><button class="chip" type="button" data-v="需要快速拉开距离" aria-pressed="false">需要快速拉开距离</button></div></div>
 <div class="field"><label for="mode">当前模式</label><select class="select" id="mode"><option>通用参考</option><option>冒险（含养成数值）</option><option>切磋（公平竞技）</option></select></div>
@@ -52,7 +52,7 @@ function copyAdvice(id){const x=data.find(v=>v.id===id);const hit=[...problems].
 function renderPending(){const rows=data.filter(x=>!x.mechanismVerified);$('#pendingBlock').style.display=rows.length?'block':'none';$('#pendingList').innerHTML=rows.map(x=>`<div class="pending-item"><b>${x.name}</b> · 其它选择</div>`).join('')}
 function fill(){const html=data.map(x=>`<option value="${x.id}">${x.name} · ${x.cost}点</option>`).join('');$('#a').innerHTML=html;$('#b').innerHTML=html;$('#b').selectedIndex=1}
 function compare(){const a=data.find(x=>x.id===$('#a').value),b=data.find(x=>x.id===$('#b').value);if(a.id===b.id){toast('请选择两个不同项目');return}$('#compareBox').classList.remove('hidden');$('#compareBox').innerHTML=`<table class="compare-table"><tr><th>项目</th><td><b>${a.name}</b></td><td><b>${b.name}</b></td></tr><tr><th>解决问题</th><td>${a.use.join('、')}</td><td>${b.use.join('、')}</td></tr><tr><th>装配点数</th><td>${a.cost}</td><td>${b.cost}</td></tr><tr><th>触发方式</th><td>${a.trigger}</td><td>${b.trigger}</td></tr><tr><th>已知效果</th><td>${a.recorded||'暂无可核对记录'}</td><td>${b.recorded||'暂无可核对记录'}</td></tr><tr><th>当前信息</th><td>${a.statusText}</td><td>${b.statusText}</td></tr></table>`}
-$('#go').onclick=()=>{render();const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;$('#resultHeading').scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'})};$('#reset').onclick=()=>{problems=new Set(['追不上目标']);$('#mode').value='通用参考';$('#budget').value='0';document.querySelector('.more-filters').open=false;render();toast('已重置筛选')};$('#compareBtn').onclick=compare;['mode','budget'].forEach(id=>$('#'+id).onchange=render);fill();render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
+$('#go').onclick=()=>{render();const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;$('#resultHeading').scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'})};$('#reset').onclick=()=>{problems=new Set(['追不上目标']);$('#mode').value='通用参考';$('#budget').value='0';document.querySelector('.more-filters').open=true;render();toast('已重置筛选')};$('#compareBtn').onclick=compare;['mode','budget'].forEach(id=>$('#'+id).onchange=render);fill();render();if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
 </script></body></html>
 
 

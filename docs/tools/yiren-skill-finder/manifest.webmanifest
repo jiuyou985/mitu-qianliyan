@@ -1,9 +1,9 @@
 {
-  "name": "异人之下｜角色与技能速查器",
-  "short_name": "技能速查器",
+  "name": "异人之下｜基础战斗机制速查",
+  "short_name": "战斗速查",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#080b16",
-  "theme_color": "#0b1020",
+  "background_color": "#faf3e4",
+  "theme_color": "#faf3e4",
   "lang": "zh-CN"
 }
